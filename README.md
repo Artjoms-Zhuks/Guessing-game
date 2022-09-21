@@ -49,7 +49,8 @@ Game UI Flow
 
 
 Technical Requirements:
-- Use C# or Java
+- Use C# (or Java for Java positions)
+- Use OOP principles
 - Game logic must be implemented in the backend
 - Validations must be implemented in the frontend and backend
 - Implement Unit Tests
