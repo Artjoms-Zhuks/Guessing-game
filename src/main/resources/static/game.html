@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guessing Game - Play</title>
+    <link rel="stylesheet" href="css_files/game_style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Guessing Game</h1>
+        <div class="nickname">NickName: <span id="playerName">TEST1</span></div>
+    </div>
+
+    <div class="game-container">
+        <div class="input-section">
+            <div class="tries-counter">Tries: <strong>0</strong></div>
+            
+            <div class="input-group">
+                <input type="number" placeholder="4 digits" maxlength="4">
+                <button class="btn-enter">Enter</button>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h3>History</h3>
+            <ul class="history-list">
+                <li class="history-item">
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="result-message win"></div>
+        
+        <button class="btn-action" onclick="history.back()" href="main.html">Exit</button>
+    </div>
+<script src="js_files/game.js"></script>
+</body>
+</html>

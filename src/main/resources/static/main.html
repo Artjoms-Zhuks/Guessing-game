@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guessing Game</title>
+    <link rel="stylesheet" href="css_files/style.css">
+</head>
+<body>
+
+    <h1>Guessing Game</h1>
+
+    <div class="rules-container">
+        <p>Hello! I will now think of a 4-digit number, and you have 8 attempts to guess it.</p>
+        <p><strong>M</strong> - correct digit, wrong place. <br> 
+           <strong>P</strong> - correct digit, correct place.</p>
+    </div>
+
+    <div class="input-group">
+        <input type="text" id="playerName" placeholder="Enter your name">
+    </div>
+
+    <div class="button-container">
+        <button class="btn-start" onclick="saveNameAndStart()">Start</button>
+        <button class="btn-leaderboard" onclick="location.href='leaderboard.html'">Leader Board</button>
+    </div>
+<script src="js_files/main.js"></script>
+</body>
+</html>
